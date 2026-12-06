@@ -36,3 +36,7 @@ Copy `.env.example` to `.env` and fill in your own values. Never commit `.env`.
 | `COINMARKETCAP_API_KEY` | Gas reporter |
 
 Note: Rinkeby has been shut down. To run the staging flow, point `hardhat.config.js` and `helper-hardhat-config.js` at a current testnet and use that network's Chainlink VRF coordinator and gas lane values.
+
+## Tested with
+
+Node 18 and the pinned versions in `package.json` (Hardhat 2.9.9, hardhat-deploy 0.11.10, Chainlink contracts 0.4.1). Newer Chainlink mocks require registering the consumer, which these tests predate.
